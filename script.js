@@ -9,7 +9,7 @@ image:"images/desarrollo.jpg"
 {
 title:"Programación de PLC",
 description:"Programamos PLC industriales para automatizar maquinaria y procesos productivos.",
-image:"images/PLC.jpg"
+image:"images/plc.jpg"
 },
 
 {
